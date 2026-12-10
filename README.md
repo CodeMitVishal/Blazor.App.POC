@@ -36,3 +36,6 @@
 - **@page Directive**: Specifies that a component should be treated as a page with a specific route.
   ```razor
   @page "/counter"
+
+
+_Last checked: 10 December 2026_
